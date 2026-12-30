@@ -1,9 +1,5 @@
 ## Hi, I’m Joaquin
 
-I’m a software engineer at Wand. I build native C++ tools and work on runtime systems and reverse engineering.
-
-[Website](https://www.joaquin.moe) · [LinkedIn](https://www.linkedin.com/in/joaquin74164) · [Discord](https://discord.com/users/696988079352709140)
-
 <p>
   <a href="https://github.com/Taiga74164?tab=overview"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://www.joaquin.moe/api/github/recently-active?includePrivate=true&amp;theme=dark">
