@@ -13,6 +13,8 @@ I’m a software engineer at Wand. I build native C++ tools and work on runtime 
     <img align="top" width="380" src="https://www.joaquin.moe/api/github/recently-starred?includePrivate=true" alt="Repositories Joaquin recently starred"></picture></a>
 </p>
 
-<a href="https://discord.com/users/696988079352709140"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://lanyard.kyrie25.dev/api/696988079352709140?theme=dark&amp;showDisplayName=false&amp;showBanner=false&amp;animated=false">
-  <img width="380" src="https://lanyard.kyrie25.dev/api/696988079352709140?theme=light&amp;showDisplayName=false&amp;showBanner=false&amp;animated=false" alt="Joaquin’s Discord presence"></picture></a>
+<p>
+  <a href="https://discord.com/users/696988079352709140"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://lanyard.kyrie25.dev/api/696988079352709140?theme=dark&amp;showDisplayName=false&amp;showBanner=false&amp;animated=false">
+    <img width="380" src="https://lanyard.kyrie25.dev/api/696988079352709140?theme=light&amp;showDisplayName=false&amp;showBanner=false&amp;animated=false" alt="Joaquin’s Discord presence"></picture></a>
+</p>
